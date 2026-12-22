@@ -67,8 +67,10 @@ void BindIntentionalOptimizer(py::module_& m, const char* name)
              py::arg("use_sigma") = true)
         .def("add_param", &IntentionalOptimizer::AddParam,
              "Register a (parameter, gradient) tensor pair, like passing a torch parameter to the "
-             "optimizer; registered tensors must outlive the optimizer",
-             py::arg("param"), py::arg("grad"))
+             "optimizer; inline Tensor temporaries passed from Python are kept alive automatically "
+             "(raw C++ pointers must still be kept alive by the caller)",
+             py::arg("param"), py::arg("grad"),
+             py::keep_alive<1, 2>(), py::keep_alive<1, 3>())
         .def("zero_grad", &IntentionalOptimizer::ZeroGrad, "Zero every registered gradient")
         .def("step", &IntentionalOptimizer::Step,
              "One optimizer step; reset=True zeroes the eligibility traces after the update",
