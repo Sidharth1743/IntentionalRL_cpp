@@ -1,0 +1,23 @@
+[build-system]
+requires = ["scikit-build-core>=0.9", "pybind11>=2.12"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "intentionalrl"
+version = "0.1.0"
+description = "C++ implementation of the Intentional Updates streaming reinforcement learning algorithms"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Intentional-RL C++ conversion"}]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: C++",
+  "Operating System :: OS Independent",
+]
+
+[tool.scikit-build]
+# Where the pure-Python package lives
+wheel.packages = ["src/intentionalrl"]
+
+[tool.scikit-build.cmake]
+version = ">=3.21"
