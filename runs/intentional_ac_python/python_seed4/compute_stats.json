@@ -1,0 +1,19 @@
+{
+  "algorithm": "intentional_ac",
+  "task": "HalfCheetah-v4",
+  "domain": "continuous",
+  "backend": "python",
+  "seed": 4,
+  "steps": 100000,
+  "episodes": 100,
+  "mean_return": 494.53388077020645,
+  "final_100_mean_return": 494.53388077020645,
+  "logical_cpu": 12,
+  "threads": 1,
+  "loop_seconds": 177.36281009999948,
+  "loop_steps_per_second": 563.8160555959769,
+  "cpu_user_seconds": 174.81,
+  "cpu_system_seconds": 1.4700000000000002,
+  "cpu_total_seconds": 176.28,
+  "peak_rss_mib": 612.34765625
+}

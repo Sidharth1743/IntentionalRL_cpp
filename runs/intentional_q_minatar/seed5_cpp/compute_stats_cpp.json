@@ -1,0 +1,18 @@
+{
+  "algorithm": "intentional_q",
+  "task": "MinAtar/Breakout-v1",
+  "domain": "minatar",
+  "backend": "cpp",
+  "seed": 5,
+  "steps": 100000,
+  "episodes": 2526,
+  "mean_return": 3.106492478226445,
+  "final_100_mean_return": 5.32,
+  "logical_cpu": 12,
+  "threads": 1,
+  "loop_seconds": 115.27041705799638,
+  "loop_steps_per_second": 867.5252727652288,
+  "cpu_user_seconds": 114.94,
+  "cpu_system_seconds": 0.010000000000000009,
+  "peak_rss_mib": 507.0703125
+}

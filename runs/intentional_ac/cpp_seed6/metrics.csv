@@ -1,0 +1,2 @@
+algorithm,task,domain,backend,seed,steps,episodes,mean_return,final_100_mean_return,logical_cpu,threads,loop_seconds,loop_steps_per_second,process_wall_seconds,cpu_user_seconds,cpu_system_seconds,cpu_total_seconds,peak_rss_mib
+intentional_ac,HalfCheetah-v4,continuous,cpp,6,100000,100,391.4652610683441,391.4652610683441,12,1,81.09126090800419,1233.1785062936344,81.10503560399957,73.7,0.08000000000000002,73.78,197.05078125

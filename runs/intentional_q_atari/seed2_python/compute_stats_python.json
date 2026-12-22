@@ -1,0 +1,18 @@
+{
+  "algorithm": "intentional_q",
+  "task": "BreakoutNoFrameskip-v4",
+  "domain": "atari",
+  "backend": "python",
+  "seed": 2,
+  "steps": 100000,
+  "episodes": 346,
+  "mean_return": 2.491329479768786,
+  "final_100_mean_return": 2.85,
+  "logical_cpu": 12,
+  "threads": 1,
+  "loop_seconds": 1162.3165432810001,
+  "loop_steps_per_second": 86.03508276473367,
+  "cpu_user_seconds": 1149.72,
+  "cpu_system_seconds": 1.8399999999999999,
+  "peak_rss_mib": 604.62109375
+}
